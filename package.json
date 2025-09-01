@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon server.js"
+    "dev": "node server.js",
+    "start": "nodemon server.js"
   },
   "keywords": [
     "postman",
@@ -17,10 +18,18 @@
   ],
   "author": "Emílio Favoretto",
   "license": "MIT",
-  "description": "",
   "dependencies": {
     "dotenv": "^17.2.1",
     "express": "^5.1.0",
     "nodemon": "^3.1.10"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emiliofavoretto/body-query-Post-e-Get.git"
+  },
+  "bugs": {
+    "url": "https://github.com/emiliofavoretto/body-query-Post-e-Get/issues"
+  },
+  "homepage": "https://github.com/emiliofavoretto/body-query-Post-e-Get#readme",
+  "description": ""
 }
